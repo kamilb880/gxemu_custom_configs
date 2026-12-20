@@ -20,6 +20,8 @@ If configs are still not loaded on emu start, check XAI Plugin in XMB: Network -
 
 ## Game List
 
+> ⚠️ **Configs marked "Requires the new gxemu mod" need the modded ps2_gxemu (20 December 2026 release) or newer.** They use new config commands (0x2D / 0x2E - PS2-accurate float math, 0x2F / 0x30 - software TLB and GS texture upload fix, 0x31 - fused DMA transfers) that older emulator versions do not support, so with an older emulator these games will not work correctly.
+
 <table>
 <thead><tr><th>Game Title</th><th>Region</th><th>Config File ID</th><th>Config description</th></tr></thead>
 <tbody>
@@ -31,7 +33,7 @@ If configs are still not loaded on emu start, check XAI Plugin in XMB: Network -
 <tr><td>Black</td><td nowrap>NTSC-U</td><td>SLUS_213.76</td><td>Config fixes character teleporting and camera spinning at end of fourth level.</td></tr>
 <tr><td>Blockbuster Hyper</td><td nowrap>NTSC-J</td><td>SLPM_621.71</td><td>Config fixes SPS issues (Tamsoft engine game).</td></tr>
 <tr><td>Bloodrayne 2</td><td nowrap>NTSC-U</td><td>SLUS_208.62</td><td>Config fixes white diagonal on-screen line and pixelated texture glitches.</td></tr>
-<tr><td>Bouken Jidai Katsugeki Goemon / Mystical Ninja Goemon Zero (prototype)</td><td nowrap>NTSC-J</td><td>SLPM_650.14 *</td><td>Config enables software TLB emulation (the game relies on the PS2 TLB) and fixes GS texture uploads - the game boots and is playable without flickering effects/HUD and without screen shaking. Supported: retail version and the Goemon Zero prototype from 26 August 2005 (SLPM_650.14 from that image, md5 f51a66e1…). The prototype from 22 June 2005 (md5 f5649987…) is not supported and stops on a black screen after the PS2 logo.</td></tr>
+<tr><td>Bouken Jidai Katsugeki Goemon / Mystical Ninja Goemon Zero (prototype)</td><td nowrap>NTSC-J</td><td nowrap>SLPM_650.14</td><td><b>⚠️ Requires the new gxemu mod (20 December 2026 release or newer)</b><br>Config enables software TLB emulation (the game relies on the PS2 TLB) and fixes GS texture uploads - the game boots and is playable without flickering effects/HUD and without screen shaking. Supported: retail version and the Goemon Zero prototype from 26 August 2005 (SLPM_650.14 from that image, md5 f51a66e1…). The prototype from 22 June 2005 (md5 f5649987…) is not supported and stops on a black screen after the PS2 logo.</td></tr>
 <tr><td>Buffy the Vampire Slayer - Chaos Bleeds</td><td nowrap>NTSC-U</td><td>SLUS_205.66</td><td>Config fixes VIF1 issues (missing textures, overall slowdown).</td></tr>
 <tr><td>Buffy the Vampire Slayer - Chaos Bleeds</td><td nowrap>PAL</td><td>SLES_518.90</td><td>Config fixes flickering graphics and frame drops (VIF1 issue).</td></tr>
 <tr><td>Burnout 2 - Point of Impact</td><td nowrap>NTSC-U</td><td>SLUS_204.97</td><td>Config fixes graphical bugs.</td></tr>
@@ -49,7 +51,7 @@ If configs are still not loaded on emu start, check XAI Plugin in XMB: Network -
 <tr><td>Dawn of Mana</td><td nowrap>NTSC-U</td><td>SLUS_215.74</td><td>Config fixes missing geometry and looped sound effects.</td></tr>
 <tr><td>Demolition Girl</td><td nowrap>PAL</td><td>SLES_534.03</td><td>Config fixes SPS issues (Tamsoft engine game).</td></tr>
 <tr><td>Disney's Golf</td><td nowrap>NTSC-U</td><td>SLUS_205.32</td><td>Config fixes all freezes (VIF1 related). Screen turns black on crossfades and while using shot meter. Shot meter is still visible. Framerate wise the game is fine and can be played through.</td></tr>
-<tr><td>Evergrace</td><td nowrap>NTSC-U</td><td>SLUS_200.16 *</td><td>Config fixes texture flickering and screen shaking and improves frame rate in heavy scenes (fused DMA transfers). Small frame drops remain in the heaviest scenes - they also occur on the hardware-based PS2 emulator.</td></tr>
+<tr><td>Evergrace</td><td nowrap>NTSC-U</td><td nowrap>SLUS_200.16</td><td><b>⚠️ Requires the new gxemu mod (20 December 2026 release or newer)</b><br>Config fixes texture flickering and screen shaking and improves frame rate in heavy scenes (fused DMA transfers). Small frame drops remain in the heaviest scenes - they also occur on the hardware-based PS2 emulator.</td></tr>
 <tr><td>Evil Twin - Cyprien's Chronicles</td><td nowrap>PAL</td><td>SLES_502.01</td><td>Config fixes PS3 shutdown when creating save file.</td></tr>
 <tr><td>Evolution Snowboarding</td><td nowrap>NTSC-U</td><td>SLUS_205.46</td><td>Config, fixes blackscreen after Konami logo.</td></tr>
 <tr><td>Evolution Snowboarding</td><td nowrap>PAL</td><td>SLES_513.92</td><td>Config fixes black screen after Konami logo.</td></tr>
@@ -104,7 +106,7 @@ If configs are still not loaded on emu start, check XAI Plugin in XMB: Network -
 <tr><td>Star Wars - The Force Unleashed</td><td nowrap>PAL</td><td>SLES_546.58</td><td>Config fixes graphical glitches, subtitles, and QTE buttons.</td></tr>
 <tr><td>Star Wars - The Force Unleashed</td><td nowrap>NTSC-U</td><td>SLUS_216.14</td><td>Config fixes graphical issues: in-game, UI, hidden subtitles</td></tr>
 <tr><td>Street Racing Syndicate</td><td nowrap>NTSC-U</td><td>SLUS_205.82</td><td>Config fixes freeze at splash screen on version 1.03. Disc version 2.00 works fine without custom config.</td></tr>
-<tr><td>Stuntman</td><td nowrap>NTSC-U</td><td>SLUS_202.50 *</td><td>Config enables PS2-accurate float math for the game's physics and AI code - AI cars no longer lose their path and crash. Also fixes in-game screen jitter, the menu screen display and the countdown digits graphics.</td></tr>
+<tr><td>Stuntman</td><td nowrap>NTSC-U</td><td nowrap>SLUS_202.50</td><td><b>⚠️ Requires the new gxemu mod (20 December 2026 release or newer)</b><br>Config enables PS2-accurate float math for the game's physics and AI code - AI cars no longer lose their path and crash. Also fixes in-game screen jitter, the menu screen display and the countdown digits graphics.</td></tr>
 <tr><td>Summoner 2</td><td nowrap>NTSC-U</td><td>SLUS_204.48</td><td>Config fixes black screen during the opening FMV sequence.</td></tr>
 <tr><td>Tales of the Abyss</td><td nowrap>NTSC-J</td><td>SLPS_255.86</td><td>Config fixes freeze at Choral Castle.</td></tr>
 <tr><td>Tales of the Abyss</td><td nowrap>NTSC-U</td><td>SLUS_213.86</td><td>Config fixes freeze at Choral Castle.</td></tr>
@@ -119,8 +121,6 @@ If configs are still not loaded on emu start, check XAI Plugin in XMB: Network -
 <tr><td>Yakuza</td><td nowrap>NTSC-U</td><td>SLUS_213.48</td><td>Config fixes game crashes in Ch.7 when loading "Mysterious Organization" and Ch.13 when loading "MBI.", Ch.3 after the funeral and a fight scene in Ch. 5. and in Ch.10 in mid-battle.</td></tr>
 </tbody>
 </table>
-
-<b>*</b> Requires the new modded <b>ps2_gxemu by kamilb880 (20 December 2026) or newer on psx-place.com</b>. These configs use new config commands (0x2D / 0x2E - PS2-accurate float math, 0x2F / 0x30 - software TLB and GS texture upload fix, 0x31 - fused DMA transfers) that older emulator versions do not support, so with an older emulator these games will not work correctly.
 
 
 ## Region Codes
