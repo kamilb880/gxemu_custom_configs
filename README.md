@@ -39,7 +39,7 @@ If configs are still not loaded on emu start, check XAI Plugin in XMB: Network -
 <tr><td>Burnout 2 - Point of Impact</td><td nowrap>NTSC-U</td><td>SLUS_204.97</td><td>Config fixes graphical bugs.</td></tr>
 <tr><td>Burnout 2 - Point of Impact</td><td nowrap>PAL</td><td>SLES_510.44</td><td>Config fixes graphical bugs.</td></tr>
 <tr><td>Burnout 3 - Takedown</td><td nowrap>NTSC-U</td><td>SLUS_210.50</td><td>Config fixes Virtual Memory Card issues.</td></tr>
-<tr><td>Bust-A-Bloc</td><td nowrap>NTSC-J</td><td>SLKA_150.30</td><td>Config fixes SPS issues (Tamsoft engine game).</td></tr>
+<tr><td>Bust-A-Bloc</td><td nowrap>NTSC-K</td><td>SLKA_150.30</td><td>Config fixes SPS issues (Tamsoft engine game).</td></tr>
 <tr><td>Car Racing Challenge</td><td nowrap>PAL</td><td>SLES_534.85</td><td>Config fixes SPS issues (Tamsoft engine game).</td></tr>
 <tr><td>Crash Bandicoot Twinsanity</td><td nowrap>NTSC-U</td><td>SLUS_209.09</td><td>Config fixes loading saved game freeze and random ingame freezes. Use game v2.00, as in v1.00 there is possible freeze after Dingodile boss fight - this is a fault of the unpatched game itself, not an emulation issue.</td></tr>
 <tr><td>Crash Tag Team Racing</td><td nowrap>NTSC-U</td><td>SLUS_211.91</td><td>Config fixes coin FPS issue.</td></tr>
@@ -55,7 +55,7 @@ If configs are still not loaded on emu start, check XAI Plugin in XMB: Network -
 <tr><td>Evil Twin - Cyprien's Chronicles</td><td nowrap>PAL</td><td>SLES_502.01</td><td>Config fixes PS3 shutdown when creating save file.</td></tr>
 <tr><td>Evolution Snowboarding</td><td nowrap>NTSC-U</td><td>SLUS_205.46</td><td>Config, fixes blackscreen after Konami logo.</td></tr>
 <tr><td>Evolution Snowboarding</td><td nowrap>PAL</td><td>SLES_513.92</td><td>Config fixes black screen after Konami logo.</td></tr>
-<tr><td>Evolution Snowboarding</td><td nowrap>NTSC-J</td><td>SLKA_250.14</td><td>Config fixes black screen after Konami logo.</td></tr>
+<tr><td>Evolution Snowboarding</td><td nowrap>NTSC-K</td><td>SLKA_250.14</td><td>Config fixes black screen after Konami logo.</td></tr>
 <tr><td>Fighting Angels</td><td nowrap>PAL</td><td>SLES_534.08</td><td>Config fixes SPS issues (Tamsoft engine game).</td></tr>
 <tr><td>Gassen Sekigahara, The</td><td nowrap>NTSC-J</td><td>SLPM_624.77</td><td>Config fixes SPS issues (Tamsoft engine game).</td></tr>
 <tr><td>Gran Turismo 3 - A-Spec</td><td nowrap>NTSC-U</td><td>SCUS_971.02</td><td>Config fixes the FMV stuttering, image shaking on car selection screen</td></tr>
@@ -83,7 +83,7 @@ If configs are still not loaded on emu start, check XAI Plugin in XMB: Network -
 <tr><td>Oanechan Go Go Go!</td><td nowrap>NTSC-J</td><td>SLPS_204.89</td><td>Config fixes SPS issues (Tamsoft engine game).</td></tr>
 <tr><td>Orphen - Scion of Sorcery</td><td nowrap>NTSC-U</td><td>SLUS_200.11</td><td>Config fixes freezing FMV sequences. Character voices in cutscenes are still doubled.</td></tr>
 <tr><td>Party Girls</td><td nowrap>PAL</td><td>SLES_534.06</td><td>Config fixes massive SPS (Tamsoft engine game).</td></tr>
-<tr><td>Party Girls</td><td nowrap>NTSC-J</td><td>SLKA_150.42</td><td>Config fixes SPS issues (Tamsoft engine game).</td></tr>
+<tr><td>Party Girls</td><td nowrap>NTSC-K</td><td>SLKA_150.42</td><td>Config fixes SPS issues (Tamsoft engine game).</td></tr>
 <tr><td>Pipo Saru [Ape Escape] 2001</td><td nowrap>NTSC-J</td><td>SCPS_110.14</td><td>Config fixes black screen after intro.</td></tr>
 <tr><td>R Racing Evolution</td><td nowrap>NTSC-U</td><td>SLUS_207.21</td><td>Config fixes minor SPS issues at the beginning of some races and while passing other cars. A slowdown appears on race start and overall speed is lowered, other than that game runs fine.</td></tr>
 <tr><td>Rally Fusion - Race of Champions</td><td nowrap>NTSC-U</td><td>SLUS_203.61</td><td>Config (required for both PAL and NTSC versions) fixes freezing upon entering a race and opening start menu bug/freeze.</td></tr>
@@ -129,7 +129,8 @@ If configs are still not loaded on emu start, check XAI Plugin in XMB: Network -
 |---|---|
 | PAL | Europe (SCES, SLES, SCED, SLED) |
 | NTSC-U | USA / Canada (SCUS, SLUS) |
-| NTSC-J | Japan / Korea / Asia / Hong Kong (SCPM, SCPS, SLKA, SLPM, SLPS, SCAJ, SLAJ) |
+| NTSC-J | Japan / Asia / Hong Kong (SCPM, SCPS, SLPM, SLPS, SCAJ, SLAJ) |
+| NTSC-K | Korea (SCKA, SLKA) |
 | NTSC-C | China Mainland (SCCS) |
 
 ## Notes
