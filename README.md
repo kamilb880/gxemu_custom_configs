@@ -20,7 +20,7 @@ If configs are still not loaded on emu start, check XAI Plugin in XMB: Network -
 
 ## Game List
 
-> ⚠️ **Configs marked "Requires the new gxemu mod" need the modded ps2_gxemu (20 December 2026 release) or newer.** They use new config commands (0x2D / 0x2E - PS2-accurate float math, 0x2F / 0x30 - software TLB and GS texture upload fix, 0x31 - fused DMA transfers) that older emulator versions do not support, so with an older emulator these games will not work correctly.
+> ⚠️ **Configs marked "Requires the new gxemu mod" need the modded ps2_gxemu – 20 December 2026 release (available [here](https://www.psx-place.com/threads/release-new-ps2_gxemu-mod-fan-control-menu-lower-input-lag-antyaliasing-accurate-math-pnach-compatibility-and-more.51944/)) or newer.** They use new config commands (0x2D / 0x2E - PS2-accurate float math, 0x2F / 0x30 - software TLB and GS texture upload fix, 0x31 - fused DMA transfers) that older emulator versions do not support, so with an older emulator these games will not work correctly.
 
 <table>
 <thead><tr><th>Game Title</th><th>Region</th><th>Config File ID</th><th>Config description</th></tr></thead>
